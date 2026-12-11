@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bayimiz Olun | Chef Çiğköfte Mersin</title>
+<meta name="description" content="Mersin ve çevresinde Chef Çiğköfte bayisi açmak için başvuru formu. Başvurunuz WhatsApp üzerinden doğrudan bize ulaşır.">
+<meta name="theme-color" content="#a3221a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chef Çiğköfte Mersin">
+<meta property="og:title" content="Bayimiz Olun | Chef Çiğköfte Mersin">
+<meta property="og:description" content="Mersin ve çevresinde Chef Çiğköfte bayisi açmak için başvuru formu. Başvurunuz WhatsApp üzerinden doğrudan bize ulaşır.">
+<meta property="og:image" content="https://chefcigkoftemersin.com/img/og.jpg">
+<link rel="icon" href="img/hero.ico">
+<link rel="apple-touch-icon" href="img/hero.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bree+Serif&amp;family=Oswald:wght@500;600&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER: js/layout.js tarafından oluşturulur (tüm sayfalarda aynı) -->
+<div id="site-header"></div>
+<script src="js/site-data.js"></script>
+<script src="js/layout.js"></script>
+
+<main>
+
+  <section class="page-hero torn-bottom" style="background-image:url('https://images.pexels.com/photos/24739741/pexels-photo-24739741.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600')">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="index.html">Ana Sayfa</a> / Bayimiz Olun</p>
+      <h1>Bayimiz Olun</h1>
+      <p>Kendi Chef Çiğköfte dükkânınızı açmak ister misiniz? Formu doldurun, sizi arayalım.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap iki-kolon">
+
+      <!-- Sol: süreç -->
+      <div>
+        <span class="kicker">Nasıl ilerliyor?</span>
+        <h2>Başvurudan açılışa beş adım</h2>
+        <!-- SEMBOLİK METİN: gerçek bayilik süreci netleşince güncellenecek -->
+        <p>Bayilik şartları, yatırım tutarı ve sözleşme ayrıntıları ilk görüşmede yüz yüze paylaşılır.</p>
+        <ol class="adimlar">
+          <li><h3>Başvuru</h3><p>Yandaki formu doldurursunuz; başvurunuz WhatsApp ile merkezimize ulaşır.</p></li>
+          <li><h3>Tanışma görüşmesi</h3><p>Sizi arar, beklentilerinizi ve bölgenizi konuşuruz.</p></li>
+          <li><h3>Yer seçimi</h3><p>Dükkânın konumunu ve büyüklüğünü birlikte değerlendiririz.</p></li>
+          <li><h3>Kurulum ve eğitim</h3><p>Tezgâh düzeni, tarif ve hijyen eğitimi merkezden verilir.</p></li>
+          <li><h3>Açılış</h3><p>Açılış günü ve sonrasında ekibimiz yanınızdadır.</p></li>
+        </ol>
+      </div>
+
+      <!-- Sağ: form -->
+      <div class="form-kart">
+        <h2>Bayilik başvuru formu</h2>
+        <p>Yıldızlı alanlar zorunludur.</p>
+
+        <form data-whatsapp="Yeni Bayilik Başvurusu" novalidate>
+          <div class="form-grid">
+            <div class="alan">
+              <label for="b-ad">Ad Soyad <span class="zorunlu">*</span></label>
+              <input id="b-ad" name="ad" type="text" autocomplete="name" required data-etiket="Ad Soyad">
+            </div>
+            <div class="alan">
+              <label for="b-tel">Telefon <span class="zorunlu">*</span></label>
+              <input id="b-tel" name="telefon" type="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required data-etiket="Telefon">
+            </div>
+            <div class="alan">
+              <label for="b-mail">E-posta</label>
+              <input id="b-mail" name="eposta" type="email" autocomplete="email" data-etiket="E-posta">
+            </div>
+            <div class="alan">
+              <label for="b-yer">Düşündüğünüz il / ilçe <span class="zorunlu">*</span></label>
+              <input id="b-yer" name="bolge" type="text" placeholder="Örn. Mersin / Erdemli" required data-etiket="Bölge">
+            </div>
+            <div class="alan">
+              <label for="b-dukkan">Dükkân durumu <span class="zorunlu">*</span></label>
+              <select id="b-dukkan" name="dukkan" required data-etiket="Dükkân durumu">
+                <option value="">Seçiniz</option>
+                <option>Hazır dükkânım var</option>
+                <option>Dükkân arıyorum</option>
+                <option>Henüz karar vermedim</option>
+              </select>
+            </div>
+            <div class="alan">
+              <label for="b-deneyim">Gıda sektöründe deneyim</label>
+              <select id="b-deneyim" name="deneyim" data-etiket="Gıda sektörü deneyimi">
+                <option value="">Seçiniz</option>
+                <option>Var</option>
+                <option>Yok</option>
+              </select>
+            </div>
+            <div class="alan tam">
+              <label for="b-butce">Yatırım bütçesi</label>
+              <select id="b-butce" name="butce" data-etiket="Yatırım bütçesi">
+                <option value="">Belirtmek istemiyorum</option>
+                <option>500.000 TL'ye kadar</option>
+                <option>500.000 – 1.000.000 TL</option>
+                <option>1.000.000 TL üzeri</option>
+              </select>
+            </div>
+            <div class="alan tam">
+              <label for="b-mesaj">Eklemek istedikleriniz</label>
+              <textarea id="b-mesaj" name="mesaj" data-etiket="Mesaj"></textarea>
+            </div>
+            <div class="tam">
+              <label class="onay">
+                <input type="checkbox" required>
+                <span><a href="kvkk.html" target="_blank">KVKK Aydınlatma Metni</a>'ni okudum; bilgilerimin başvurumun değerlendirilmesi için kullanılmasını kabul ediyorum. <span class="zorunlu" style="color:var(--red)">*</span></span>
+              </label>
+            </div>
+            <div class="tam form-alt">
+              <p class="form-not">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20.5l1.4-4.8A8.5 8.5 0 1 1 20.5 11.5z"/></svg>
+                Gönder'e bastığınızda WhatsApp açılır ve başvurunuz hazır yazılmış gelir. Son olarak WhatsApp'ta "Gönder"e basmanız yeterli.
+              </p>
+              <button class="btn btn-red" type="submit">WhatsApp ile Gönder</button>
+            </div>
+          </div>
+          <p class="form-basari" role="status">WhatsApp açılıyor… Açılmadıysa bizi <a data-tel href="#"></a> numarasından arayabilirsiniz.</p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER: js/layout.js tarafından oluşturulur (tüm sayfalarda aynı) -->
+<div id="site-footer"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
