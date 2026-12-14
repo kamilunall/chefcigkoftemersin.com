@@ -74,7 +74,7 @@ var FOOTER_BLOG = [
       '<div class="wrap header-inner">' +
         '<a class="brand" href="index.html" aria-label="' + SITE.ad + ' ana sayfa">' +
           /* LOGO: img/hero.png — dosya yoksa yazılı logo görünür */
-          '<img src="img/hero.png" alt="' + SITE.ad + '" width="180" height="60" onerror="this.parentNode.classList.add(\'no-logo\')">' +
+          '<img src="img/hero.png" alt="' + SITE.ad + '" width="116" height="76" onerror="this.parentNode.classList.add(\'no-logo\')">' +
           '<span class="brand-text">Chef Çiğköfte<small>Mersin</small></span>' +
         "</a>" +
         '<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç">' +
